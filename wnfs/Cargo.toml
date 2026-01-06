@@ -45,7 +45,7 @@ serde_ipld_dagcbor = "0.6"
 sha3 = "0.10"
 skip_ratchet = { version = "0.3", features = ["serde"] }
 thiserror = "1.0"
-tokio = { version = "1.34", features = ["io-util"] }
+tokio = { version = "1.38", features = ["io-util"] }
 tokio-util = { version = "0.7.10", features = ["compat"] }
 wnfs-common = { path = "../wnfs-common", version = "=0.2.0" }
 wnfs-hamt = { path = "../wnfs-hamt", version = "=0.2.0" }
